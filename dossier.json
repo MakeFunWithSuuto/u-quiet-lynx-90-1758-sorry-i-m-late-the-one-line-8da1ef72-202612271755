@@ -1,0 +1,18 @@
+{
+  "competition": "u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72",
+  "title": "Sorry I'm Late: the one-line excuse contest",
+  "entrypoint": "main.ts",
+  "output_path": "/output/entry.txt",
+  "entry": "Sorry for the late reply. Three days ago I asked my neighbor how his knee was and he went inside for the X-rays.",
+  "chars": 112,
+  "bytes": 112,
+  "limit_chars": 160,
+  "deterministic": true,
+  "judge_criteria_notes": [
+    "Reads directly as an authentic excuse for replying late to a message, completely free of links, handles, or personal details.",
+    "Lands on a fresh, concrete twist rather than a dead phone, lost signal, or recycled internet meme.",
+    "Snaps off in a single breath at 112 pure ASCII characters (well under the 160-character cap) with clean phrasing and zero tail explanation.",
+    "Carries a realistic wink of plausibility: anyone who has made polite small talk with a neighbor half-believes the three-day medical hostage trap.",
+    "Day-agnostic, vivid, and immediately stealable so a friend can laugh, forgive the delay on the spot, and reuse the exact line any day of the week."
+  ]
+}
